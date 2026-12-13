@@ -13,7 +13,16 @@ import html as htmllib
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://kupfra.com/"
 APP_STORE = "https://apps.apple.com/app/id6827716801"
+PROVIDER_TOKEN = "127986706"
 APP_ID = "6827716801"
+
+
+def tracked_link(page):
+    """App Store link with campaign tracking, one campaign per page: home-en, support-en, 404."""
+    name = page.removesuffix(".html")
+    campaign = {"index": "home-en", "404": "404"}.get(name, f"{name}-en")
+    return f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt={PROVIDER_TOKEN}&ct={campaign}&mt=8"
+
 EMAIL = "iosallapps@gmail.com"
 STYLE_VERSION = "20261116s"
 FORBIDDEN = ["—", "–", "&mdash;", "&ndash;", "&#8212;", "&#8211;"]
@@ -190,7 +199,7 @@ def main():
             source = source.replace("</head>", "    <!-- build:ld -->\n    <!-- /build:ld -->\n</head>", 1)
         source = replace_block(source, "ld", render_ld(page, source))
         source = replace_block(source, "head", render_head(page))
-        source = replace_block(source, "header", HEADER.format(app_store=APP_STORE))
+        source = replace_block(source, "header", HEADER.format(app_store=tracked_link(page)))
         source = replace_block(source, "footer", FOOTER.format(email=EMAIL))
         for dash in FORBIDDEN:
             if dash in source:
