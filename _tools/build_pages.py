@@ -40,20 +40,19 @@ STYLE_VERSION = "20261220a"
 FORBIDDEN = ["—", "–", "&mdash;", "&ndash;", "&#8212;", "&#8211;"]
 
 DESC = ("Construction and electrical calculator with a 3D stair designer: cable size, concrete, tiles, roof and more, "
-        "with the working shown. Free on iPhone and iPad.")
-LASTMOD = "2026-11-15"
-# The home page changed with the guides block.
-HOME_LASTMOD = "2026-12-20"
+        "with the working shown. Free to download on iPhone and iPad.")
+LASTMOD = "2026-12-20"
+HOME_LASTMOD = LASTMOD
 ORG = {"@type": "Organization", "name": "Visto Apps", "url": "https://vistoapps.com",
        "founder": {"@type": "Person", "name": "Darius Cirjan"}}
 
 PAGES = {
     "index.html": ("Kupfra: Construction & Electrical Calculator", DESC, ""),
-    "support.html": ("Kupfra Support: Unlock, Restore, Units, Contact", "Help with Kupfra: unlock and restore purchases, manage a subscription, "
+    "support.html": ("Kupfra Support: Full Access, Restore, Units, Contact", "Help with Kupfra: get full access, restore purchases, manage a subscription, "
                      "set units and standards by region, add your logo to client PDFs, and get in touch.", "support.html"),
     "privacy.html": ("Privacy Policy | Kupfra", "How Kupfra handles your data: projects stay on your device, no accounts, and Google and "
                      "RevenueCat handle ads, analytics, crash reports and purchases.", "privacy.html"),
-    "terms.html": ("Terms of Use | Kupfra", "The terms for using Kupfra: the free version, ads, subscriptions, the lifetime unlock, "
+    "terms.html": ("Terms of Use | Kupfra", "The terms for using Kupfra: the free version, ads, subscriptions, the lifetime purchase, "
                    "and why results are estimates, not an electrical or structural sign-off.", "terms.html"),
     "404.html": ("Page not found | Kupfra", "This page does not exist. Go back to Kupfra, the construction and electrical calculator.", None),
 }
@@ -146,7 +145,7 @@ FOOTER = """<footer class="site-footer">
 # "chrome" block of _tools/guides/i18n/<lang>.json; its links still go to the English pages.
 CHROME_EN = {
     "locale": "en_US", "home_aria": "Kupfra, home", "nav_aria": "Main", "modules": "Modules",
-    "calculators": "Calculators", "stairs": "Stairs", "price": "Free and unlock", "questions": "Questions",
+    "calculators": "Calculators", "stairs": "Stairs", "price": "Free and full access", "questions": "Questions",
     "guides": "Guides", "badge_alt": "Download Kupfra on the App Store",
     "maker": "Kupfra is made by Visto Apps, the brand of Darius Cirjan. Questions go straight to me:",
     "footer_aria": "Footer", "support": "Support", "privacy": "Privacy", "terms": "Terms",
