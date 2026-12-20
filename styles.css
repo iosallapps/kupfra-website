@@ -203,14 +203,12 @@ p:last-child { margin-bottom: 0; }
 .hero-glow::before {
     width: 70vmax; height: 70vmax;
     right: -18vmax; top: 2vmax;
-    background: radial-gradient(closest-side, color-mix(in srgb, var(--c1) 30%, transparent), color-mix(in srgb, var(--c1) 8%, transparent) 55%, transparent 72%);
-    animation: drift 18s ease-in-out infinite alternate;
+    background: none;
 }
 .hero-glow::after {
     width: 46vmax; height: 46vmax;
     left: -16vmax; bottom: -10vmax;
-    background: radial-gradient(closest-side, color-mix(in srgb, var(--c2) 35%, transparent), transparent 70%);
-    animation: drift 24s ease-in-out infinite alternate-reverse;
+    background: none;
 }
 @keyframes drift {
     from { transform: translate3d(0, 0, 0) scale(1); }
@@ -234,12 +232,7 @@ p:last-child { margin-bottom: 0; }
 .hero h1 .line { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
 .hero h1 .line > span {
     display: block;
-    background: linear-gradient(100deg, var(--paper) 0%, var(--paper) 40%, #FFD0A6 48%, var(--copper-hi) 52%, var(--paper) 60%, var(--paper) 100%);
-    background-size: 300% 100%;
-    background-position: 100% 0;
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
+    color: var(--paper);
 }
 
 .hero-sub { font-size: clamp(1.0625rem, 1.6vw, 1.25rem); color: #e3d8df; max-width: 34rem; }
@@ -441,9 +434,7 @@ p:last-child { margin-bottom: 0; }
     height: 100%;
     padding: 14px 14px 18px;
     border-radius: 18px;
-    background:
-        radial-gradient(240px circle at var(--gx) var(--gy), color-mix(in srgb, var(--c1) 16%, transparent), transparent 70%),
-        linear-gradient(180deg, #1C1915, #141210);
+    background: linear-gradient(180deg, #1C1915, #141210);
     border: 1px solid var(--line);
     transform: perspective(800px) rotateX(var(--rx)) rotateY(var(--ry));
     transition: transform 0.4s var(--ease), border-color 0.3s;
@@ -494,7 +485,7 @@ p:last-child { margin-bottom: 0; }
     content: "";
     position: absolute; inset: 0;
     pointer-events: none;
-    background: radial-gradient(60% 40% at 50% 100%, color-mix(in srgb, var(--c1) 14%, transparent), transparent 70%);
+    background: none;
 }
 .turn-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
 .turn-controls button {
@@ -529,11 +520,12 @@ p:last-child { margin-bottom: 0; }
 /* ---------- Norms marquee ---------- */
 
 .norms { margin-top: clamp(80px, 11vw, 150px); padding: 30px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; }
-.marquee { display: flex; width: max-content; }
-.marquee ul { display: flex; flex-shrink: 0; list-style: none; margin: 0; padding: 0; }
+.marquee { display: flex; width: auto; }
+.marquee ul { display: flex; flex-wrap: wrap; flex-shrink: 1; list-style: none; margin: 0; padding: 0; }
+.marquee ul + ul { display: none; }
 .marquee li {
     padding: 0 0.6em;
-    font-size: clamp(2.25rem, 6vw, 4.75rem);
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
     font-weight: 800;
     letter-spacing: -0.02em;
     line-height: 1.1;
@@ -543,17 +535,6 @@ p:last-child { margin-bottom: 0; }
 }
 .marquee li:nth-child(odd) { color: var(--paper); -webkit-text-stroke: 0; }
 .marquee li::after { content: ""; display: inline-block; width: 0.22em; height: 0.22em; margin-left: 1.2em; border-radius: 50%; background: var(--copper); vertical-align: middle; }
-@media (prefers-reduced-motion: no-preference) {
-    .marquee { animation: marquee 38s linear infinite; }
-    .norms:hover .marquee { animation-play-state: paused; }
-}
-@media (prefers-reduced-motion: reduce) {
-    .marquee { width: auto; }
-    .marquee ul { flex-wrap: wrap; flex-shrink: 1; }
-    .marquee ul + ul { display: none; }
-    .marquee li { font-size: clamp(1.5rem, 4vw, 2.5rem); }
-}
-@keyframes marquee { to { transform: translate3d(-50%, 0, 0); } }
 
 /* ---------- Region, price, privacy ---------- */
 
@@ -577,9 +558,7 @@ p:last-child { margin-bottom: 0; }
 .price-col.unlock {
     position: relative;
     border-color: color-mix(in srgb, var(--copper-text) 35%, transparent);
-    background:
-        radial-gradient(120% 90% at 100% 0%, color-mix(in srgb, var(--c1) 22%, transparent), transparent 60%),
-        var(--graphite);
+    background: var(--graphite);
 }
 .price-foot { margin-top: 20px; color: var(--dust); font-size: 0.9375rem; max-width: 52rem; }
 
@@ -627,7 +606,7 @@ p:last-child { margin-bottom: 0; }
     width: 120vmax; height: 120vmax;
     transform: translate(-50%, -50%);
     z-index: -1;
-    background: radial-gradient(closest-side, color-mix(in srgb, var(--c1) 32%, transparent), color-mix(in srgb, var(--c1) 6%, transparent) 50%, transparent 70%);
+    background: none;
 }
 .closing h2 { margin: 0 auto 32px; max-width: 14ch; font-size: clamp(2.5rem, 8vw, 6.5rem); font-stretch: 125%; font-weight: 820; letter-spacing: -0.035em; line-height: 0.95; }
 .closing .badge img { height: 56px; margin: 0 auto; }
@@ -665,7 +644,7 @@ p:last-child { margin-bottom: 0; }
     width: 70vmax; height: 70vmax;
     z-index: -1;
     pointer-events: none;
-    background: radial-gradient(closest-side, color-mix(in srgb, var(--c1) 16%, transparent), transparent 70%);
+    background: none;
 }
 .container {
     width: 100%;
@@ -719,12 +698,7 @@ p:last-child { margin-bottom: 0; }
 body { position: relative; background: var(--bg); }
 body::before {
     content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1500px; z-index: -1; pointer-events: none;
-    background:
-        radial-gradient(38% 30% at 16% 8%, color-mix(in srgb, var(--c1) 50%, transparent), transparent 70%),
-        radial-gradient(34% 28% at 84% 14%, color-mix(in srgb, var(--c2) 70%, transparent), transparent 70%),
-        radial-gradient(46% 30% at 50% 42%, color-mix(in srgb, var(--c3) 38%, transparent), transparent 72%),
-        radial-gradient(60% 40% at 50% 0%, color-mix(in srgb, var(--c1) 18%, var(--bg-2)), transparent 80%),
-        linear-gradient(180deg, var(--bg-2), var(--bg) 85%);
+    background: linear-gradient(180deg, var(--bg-2), var(--bg) 85%);
     -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent);
             mask-image: linear-gradient(180deg, #000 70%, transparent);
 }
@@ -737,11 +711,7 @@ body::after {
 
 h1, h2 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01em; text-wrap: balance; }
 h3 { font-weight: 600; letter-spacing: -0.01em; }
-h1 em, h2 em {
-    font-style: italic; padding-right: 0.06em;
-    background: linear-gradient(95deg, var(--accent-a), var(--accent-b) 60%, color-mix(in srgb, var(--accent-b) 60%, white));
-    -webkit-background-clip: text; background-clip: text; color: transparent;
-}
+h1 em, h2 em { font-style: normal; color: var(--accent-a); }
 h2 { font-size: clamp(2.25rem, 5vw, 3.75rem); line-height: 1.04; max-width: 18ch; }
 .hero h1 { font-size: clamp(3.25rem, 13vw, 6rem); line-height: 0.96; letter-spacing: -0.015em; }
 @media (min-width: 960px) { .hero h1 { font-size: clamp(4.25rem, 6.8vw, 6.5rem); } }
@@ -757,7 +727,7 @@ h2 { font-size: clamp(2.25rem, 5vw, 3.75rem); line-height: 1.04; max-width: 18ch
 .doc h1 { font-weight: 400; letter-spacing: -0.015em; line-height: 1; font-size: clamp(2.75rem, 8vw, 4.5rem); }
 .doc h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.75rem, 3.4vw, 2.25rem); line-height: 1.1; letter-spacing: -0.005em; }
 .plate dd { font-family: var(--serif); font-weight: 400; font-size: clamp(3rem, 6vw, 4.75rem); }
-.marquee li { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: 0; font-size: clamp(2.5rem, 6.4vw, 5rem); }
+.marquee li { font-family: var(--serif); font-style: normal; font-weight: 400; letter-spacing: 0; font-size: clamp(1.5rem, 4vw, 2.5rem); }
 
 /* Pill nav, glass header */
 .site-header.is-scrolled { -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
@@ -778,11 +748,11 @@ h2 { font-size: clamp(2.25rem, 5vw, 3.75rem); line-height: 1.04; max-width: 18ch
     border: 1px solid var(--glass-line);
     box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
 }
-.tool { background: radial-gradient(240px circle at var(--gx) var(--gy), color-mix(in srgb, var(--c1) 22%, transparent), transparent 70%), linear-gradient(160deg, color-mix(in srgb, var(--c1) 10%, rgba(255,255,255,.05)), rgba(255,255,255,.03)); }
+.tool { background: linear-gradient(160deg, color-mix(in srgb, var(--c1) 10%, rgba(255,255,255,.05)), rgba(255,255,255,.03)); }
 .tool:hover { border-color: color-mix(in srgb, var(--c1) 55%, white 10%); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4); }
 .price-col.unlock { background: linear-gradient(160deg, color-mix(in srgb, var(--c1) 28%, transparent), color-mix(in srgb, var(--c2) 30%, transparent)); border-color: color-mix(in srgb, var(--c1) 55%, white 10%); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4); }
 .privacy-band { border-radius: 28px; background: linear-gradient(120deg, color-mix(in srgb, var(--c1) 16%, rgba(255,255,255,.04)), color-mix(in srgb, var(--c2) 26%, rgba(255,255,255,.03))); border-color: color-mix(in srgb, var(--c1) 35%, var(--glass-line)); }
-.turn-stage { background: radial-gradient(closest-side, rgba(24, 10, 21, .9), rgba(12, 5, 10, .85)); }
+.turn-stage { background: rgba(18, 8, 15, .88); }
 .tool .free { background: linear-gradient(180deg, color-mix(in srgb, var(--c1) 55%, white), var(--c1)); color: var(--on-c1); border: 0; }
 .note { border-color: color-mix(in srgb, var(--c1) 40%, transparent); background: color-mix(in srgb, var(--c1) 8%, transparent); }
 .faq { display: grid; gap: 12px; }
@@ -793,7 +763,7 @@ h2 { font-size: clamp(2.25rem, 5vw, 3.75rem); line-height: 1.04; max-width: 18ch
 .turn-controls button { border-color: var(--glass-line); background: var(--glass); color: var(--paper); }
 .turn-controls button[aria-pressed="true"] { color: var(--on-c1); background: linear-gradient(180deg, color-mix(in srgb, var(--c1) 55%, white), var(--c1)); border-color: transparent; }
 .closing { border-top: 0; }
-.closing::before { background: radial-gradient(closest-side, color-mix(in srgb, var(--c1) 38%, transparent), color-mix(in srgb, var(--c2) 24%, transparent) 50%, transparent 70%); }
+.closing::before { background: none; }
 .plate-band { border-color: var(--line); background: rgba(255,255,255,.03); }
 .norms { border-color: var(--line); }
 .site-footer { border-top: 1px solid var(--line); }
