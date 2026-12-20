@@ -843,8 +843,8 @@ body::before { transform-origin: 50% 100%; scale: 1 calc(1 + var(--osy, 0) / 150
 .guide-body section { scroll-margin-top: 90px; }
 .guide-body section > h2 { font-family: var(--serif); font-weight: 400; max-width: none; font-size: clamp(1.75rem, 3.2vw, 2.375rem); line-height: 1.1; letter-spacing: -0.005em; margin: 48px 0 14px; }
 .guide-body .guide-answer { padding: 20px 24px; border-radius: 20px; background: var(--glass); border: 1px solid var(--glass-line); color: var(--paper); }
-.guide-body .guide-formula { padding: 16px 20px; border-radius: 14px; border-left: 3px solid var(--c1); background: color-mix(in srgb, var(--c1) 8%, transparent); color: var(--paper); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
-.guide-toc { margin: 24px 0 0; padding: 18px 24px; border-left: 3px solid var(--c1); border-radius: 0 16px 16px 0; background: rgba(255, 255, 255, 0.03); }
+.guide-body .guide-formula { padding: 16px 20px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--c1) 40%, transparent); background: color-mix(in srgb, var(--c1) 8%, transparent); color: var(--paper); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.guide-toc { margin: 24px 0 0; padding: 18px 24px; border: 1px solid var(--glass-line); border-radius: 16px; background: rgba(255, 255, 255, 0.03); }
 .guide-toc ol { margin: 0; padding-left: 1.3em; }
 .guide-toc li { margin-bottom: 4px; }
 .guide-toc a { color: #e3d8df; }
