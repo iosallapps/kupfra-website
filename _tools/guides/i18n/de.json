@@ -1,0 +1,82 @@
+{
+  "ui": {
+    "lang_self": "Deutsch",
+    "skip": "Zum Inhalt springen",
+    "crumb_guides": "Ratgeber",
+    "crumb_aria": "Brotkrumen",
+    "updated": "Aktualisiert",
+    "date": "20. Dezember 2026",
+    "more": "Weitere Ratgeber",
+    "read": "Ratgeber lesen",
+    "langs_label": "Auch auf",
+    "langs_aria": "Andere Sprachen",
+    "cta_h2": "Lassen Sie Kupfra auf der Baustelle rechnen.",
+    "cta_lede": "Maße einmal eingeben, und Kupfra zeigt Volumen, Säcke, Fliesen oder Eimer zum Einkaufen, mit dem Rechenweg hinter jeder Zahl.",
+    "cta_req": "Kupfra lässt sich für iPhone und iPad kostenlos laden. Der Betonrechner ist in der kostenlosen Version enthalten, Fliesen, Farbe und Mauerwerk gibt es mit Vollzugriff.",
+    "teaser_h2": "Ratgeber für Material",
+    "teaser_lede": "Wie viel Beton, Steine, Fliesenkleber und Farbe Sie kaufen müssen, mit Formel und Rechenbeispiel.",
+    "teaser_all": "Alle Ratgeber"
+  },
+  "index": {
+    "title": "Kupfra Ratgeber: Beton, Steine, Fliesenkleber, Farbe",
+    "description": "Wie viel Beton, Steine, Fliesenkleber und Farbe Sie brauchen: die Formel, ein Rechenbeispiel und der Zuschlag, mit denselben Werten wie Kupfra.",
+    "h1": "Ratgeber für Material",
+    "lede": "Klare Antworten darauf, wie viel Material eine Arbeit braucht. Jeder Ratgeber zeigt die Formel, ein Rechenbeispiel in Metern und Kilogramm und den üblichen Zuschlag, mit denselben Zahlen, die Kupfra verwendet."
+  },
+  "guides": {
+    "how-much-concrete-do-i-need": {
+      "slug": "wie-viel-beton-brauche-ich",
+      "ct": "concrete",
+      "title": "Wie viel Beton brauche ich? Beton berechnen in m³",
+      "description": "Beton berechnen für Bodenplatte, Streifenfundament, Punktfundament oder Zaunpfosten: Volumen in m³, Zuschlag und Zement in Säcken à 25 kg.",
+      "h1": "Wie viel Beton brauche ich?",
+      "card": "Volumen für Bodenplatte, Fundament und Pfosten, der Zuschlag und der Zement in Säcken."
+    },
+    "how-many-bricks-per-square-meter": {
+      "slug": "wie-viele-steine-pro-m2",
+      "ct": "bricks",
+      "title": "Wie viele Steine pro m²? NF, DF, 2DF und Porenbeton",
+      "description": "Wie viele Steine pro m² Wand im NF, DF und 2DF und wie viele Porenbeton-Plansteine, dazu eine ganze Wand gerechnet und der Mörtel dafür.",
+      "h1": "Wie viele Steine pro m²?",
+      "card": "Steine pro m² für NF, DF, 2DF und Porenbeton, eine ganze Wand gerechnet und der Mörtel dazu."
+    },
+    "how-much-tile-adhesive-and-grout": {
+      "slug": "fliesenkleber-verbrauch",
+      "ct": "adhesive",
+      "title": "Fliesenkleber Verbrauch pro m²: Zahnung und Fugenmörtel",
+      "description": "Fliesenkleber Verbrauch pro m² für 8, 10 und 12 mm Zahnung, die richtige Zahnung für 60x60, Buttering-Floating und der Fugenmörtel.",
+      "h1": "Fliesenkleber Verbrauch pro m²",
+      "card": "Kleber pro m² nach Zahnung, die Zahnung für Ihre Fliese und der Fugenmörtel aus Fliese und Fuge."
+    },
+    "how-much-paint-do-i-need": {
+      "slug": "wie-viel-farbe-brauche-ich",
+      "ct": "paint",
+      "title": "Wie viel Farbe brauche ich? Liter pro m² und Zimmer",
+      "description": "Wie viel Farbe Sie für 20, 30 oder 40 m², für eine Wand oder ein ganzes Zimmer brauchen: Fläche, Anstriche und Ergiebigkeit in Litern.",
+      "h1": "Wie viel Farbe brauche ich?",
+      "card": "Fläche, Anstriche und Ergiebigkeit, umgerechnet in Liter und Eimer."
+    }
+  },
+  "chrome": {
+    "locale": "de_DE",
+    "home_aria": "Kupfra, Startseite",
+    "nav_aria": "Hauptmenü",
+    "modules": "Module",
+    "calculators": "Rechner",
+    "stairs": "Treppen",
+    "price": "Gratis, Vollzugriff",
+    "questions": "Fragen",
+    "guides": "Ratgeber",
+    "badge_alt": "Kupfra im App Store laden",
+    "maker": "Kupfra wird von Visto Apps entwickelt, der Marke von Darius Cirjan. Fragen gehen direkt an mich:",
+    "footer_aria": "Fußzeile",
+    "support": "Support",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "more_apps": "Weitere Apps von Visto Apps",
+    "trademarks": "iPhone, iPad und App Store sind Marken oder Dienstleistungsmarken von Apple Inc. IEC, BS, NEC, DIN und IRC werden nur genannt, um zu sagen, welchen veröffentlichten Regeln Kupfra folgt. Kupfra ist mit keiner Normungsorganisation verbunden und wird von keiner empfohlen.",
+    "hosting": "Diese Website wird von GitHub, Inc. auf GitHub Pages gehostet. Kontakt:",
+    "brand": "Visto Apps, die Marke von Darius Cirjan.",
+    "made_by": "Entwickelt von"
+  }
+}

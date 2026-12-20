@@ -1,0 +1,90 @@
+            <p class="guide-answer"><strong>Réponse courte :</strong> un béton courant de classe C20/25 demande environ 300 kg de ciment par m³, soit 8,57 sacs de 35 kg ou 12 sacs de 25 kg. On achète donc 9 sacs de 35 kg pour un mètre cube. Une chape dosée 1:4 demande 380 kg de ciment par m³, soit 10,86 sacs de 35 kg ou 15,2 sacs de 25 kg.</p>
+
+            <nav class="guide-toc" aria-label="Sur cette page">
+                <ol>
+                    <li><a href="#dosage">Le dosage pour 1 m³</a></li>
+                    <li><a href="#formule">La formule</a></li>
+                    <li><a href="#dalle">Exemple : une dalle</a></li>
+                    <li><a href="#chape">Exemple : une chape</a></li>
+                    <li><a href="#kupfra">Le faire dans Kupfra</a></li>
+                    <li><a href="#faq">Questions</a></li>
+                </ol>
+            </nav>
+
+            <section id="dosage">
+                <h2>Le dosage pour 1 m³</h2>
+                <p>Ces quantités sont des valeurs courantes de gâchée sur chantier pour un mètre cube. Le dosage d’une centrale à béton ou l’étude d’un ingénieur prime toujours.</p>
+                <div class="guide-table">
+                    <table>
+                        <caption>Ciment, sable, gravier et eau pour 1 m³</caption>
+                        <thead><tr><th scope="col">Dosage</th><th scope="col">Ciment</th><th scope="col">Sacs de 35 kg</th><th scope="col">Sacs de 25 kg</th><th scope="col">Sable 0/4</th><th scope="col">Gravier</th><th scope="col">Eau</th></tr></thead>
+                        <tbody>
+                            <tr><td>C16/20</td><td>270 kg</td><td>7,71</td><td>10,8</td><td>800 kg</td><td>1110 kg</td><td>175 L</td></tr>
+                            <tr><td>C20/25</td><td>300 kg</td><td>8,57</td><td>12</td><td>780 kg</td><td>1100 kg</td><td>180 L</td></tr>
+                            <tr><td>C25/30</td><td>340 kg</td><td>9,71</td><td>13,6</td><td>740 kg</td><td>1100 kg</td><td>180 L</td></tr>
+                            <tr><td>Chape 1:4</td><td>380 kg</td><td>10,86</td><td>15,2</td><td>1520 kg</td><td>sans gravier</td><td>170 L</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Le nombre de sacs se lit avant arrondi. En magasin, on arrondit toujours au sac entier supérieur : 8,57 sacs de 35 kg deviennent 9 sacs.</p>
+            </section>
+
+            <section id="formule">
+                <h2>La formule</h2>
+                <p class="guide-formula">Volume à couler = longueur × largeur × épaisseur × (1 + marge ÷ 100)<br>Ciment en kg = volume × ciment par m³ du dosage<br>Sacs = ciment ÷ poids du sac, arrondi au-dessus</p>
+                <p>Le sable, le gravier et l’eau se calculent de la même façon, avec les valeurs du tableau. Une marge de 5 % couvre les pertes et un fond un peu plus bas par endroits. Le <a href="/guides/how-much-concrete-do-i-need/">guide du calcul de béton</a> explique comment trouver le volume d’une dalle, d’une semelle ou d’un poteau.</p>
+            </section>
+
+            <section id="dalle">
+                <h2>Exemple : une dalle</h2>
+                <ol class="guide-steps" data-howto="Comment calculer les sacs de ciment pour une dalle">
+                    <li><h3>Calculer le volume</h3><p>Une dalle de 5 × 4 m et 15 cm d’épaisseur : 5 × 4 × 0,15 = 3,00 m³.</p></li>
+                    <li><h3>Ajouter la marge</h3><p>3,00 × 1,05 = 3,15 m³.</p></li>
+                    <li><h3>Calculer le ciment</h3><p>En C20/25, 3,15 × 300 = 945 kg de ciment.</p></li>
+                    <li><h3>Compter les sacs</h3><p>945 ÷ 35 = 27 sacs de 35 kg, ou 38 sacs de 25 kg. Il faut aussi 2457 kg de sable, 3465 kg de gravier et 567 L d’eau.</p></li>
+                </ol>
+            </section>
+
+            <section id="chape">
+                <h2>Exemple : une chape</h2>
+                <p>Une chape ne contient pas de gravier : c’est du ciment et du sable, ici au dosage 1:4. Pour une pièce de 20 m² et une chape de 5 cm :</p>
+                <ol class="guide-steps" data-howto="Comment calculer le ciment pour une chape">
+                    <li><h3>Calculer le volume</h3><p>20 × 0,05 = 1,00 m³, soit 1,05 m³ avec 5 % de marge.</p></li>
+                    <li><h3>Calculer le ciment</h3><p>1,05 × 380 = 399 kg de ciment.</p></li>
+                    <li><h3>Compter les sacs</h3><p>399 ÷ 35 = 11,4, donc 12 sacs de 35 kg, ou 16 sacs de 25 kg.</p></li>
+                    <li><h3>Ajouter le sable et l’eau</h3><p>1596 kg de sable et 178,5 L d’eau.</p></li>
+                </ol>
+                <p>Avec 10 cm d’épaisseur, le volume double : 2,10 m³ avec la marge et 798 kg de ciment, soit 32 sacs de 25 kg.</p>
+            </section>
+
+            <section id="kupfra">
+                <h2>Le faire dans Kupfra</h2>
+                <ol class="guide-steps" data-howto="Comment calculer les sacs de ciment dans Kupfra">
+                    <li><h3>Ouvrir « Béton et chape »</h3><p>Touchez « Outils », puis « Construction », puis « Béton et chape ». Ce calcul fait partie de la version gratuite.</p></li>
+                    <li><h3>Entrer l’ouvrage</h3><p>Choisissez « Dalle », « Semelle filante », « Poteau » ou « Poteau rond » et saisissez les dimensions. La « Marge de chutes » est réglée sur 5 % et se modifie.</p></li>
+                    <li><h3>Choisir le dosage</h3><p>Dans « Dosage », prenez la classe de béton voulue, par exemple « C20/25 », ou « Chape 1:4 » pour une chape.</p></li>
+                    <li><h3>Lire les sacs</h3><p>Kupfra affiche le « Ciment » en kg et en « Sacs de 35 kg » ou de 25 kg, arrondis au sac entier, avec le « Sable 0/4 », le « Gravier 4/16 ou 4/32 » et l’« Eau ».</p></li>
+                </ol>
+            </section>
+
+            <section id="faq">
+                <h2>Questions</h2>
+                <div class="qa">
+                    <details class="qa-item">
+                        <summary>Combien de sacs de ciment pour 1 m³ de béton ?</summary>
+                        <p>Pour un béton C20/25 courant, 300 kg de ciment, soit 8,57 sacs de 35 kg ou 12 sacs de 25 kg. On achète donc 9 sacs de 35 kg ou 12 sacs de 25 kg.</p>
+                    </details>
+                    <details class="qa-item">
+                        <summary>Combien de sacs de ciment pour 1 m³ de chape ?</summary>
+                        <p>Une chape 1:4 demande 380 kg de ciment par m³, soit 10,86 sacs de 35 kg ou 15,2 sacs de 25 kg, avec 1520 kg de sable et 170 L d’eau.</p>
+                    </details>
+                    <details class="qa-item">
+                        <summary>Combien de sable et de gravier pour 1 m³ de béton ?</summary>
+                        <p>En C20/25, comptez 780 kg de sable 0/4 et 1100 kg de gravier pour 300 kg de ciment et 180 L d’eau.</p>
+                    </details>
+                    <details class="qa-item">
+                        <summary>Quel dosage pour une fondation ?</summary>
+                        <p>La classe de béton, les dimensions et le ferraillage d’une fondation viennent des plans ou d’un bureau d’études, selon les règles locales. Les valeurs ci-dessus servent à estimer les achats pour un dosage déjà choisi.</p>
+                    </details>
+                </div>
+            </section>

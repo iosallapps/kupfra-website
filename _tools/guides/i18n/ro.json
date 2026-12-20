@@ -1,0 +1,82 @@
+{
+  "ui": {
+    "lang_self": "Română",
+    "skip": "Sari la conținut",
+    "crumb_guides": "Ghiduri",
+    "crumb_aria": "Firul de navigare",
+    "updated": "Actualizat",
+    "date": "20 decembrie 2026",
+    "more": "Alte ghiduri",
+    "read": "Citește ghidul",
+    "langs_label": "Și în",
+    "langs_aria": "Alte limbi",
+    "cta_h2": "Lăsați Kupfra să facă socotelile pe șantier.",
+    "cta_lede": "Introduceți dimensiunile o singură dată, iar Kupfra arată volumul, câți saci, plăci sau găleți să cumpărați și calculul din spatele fiecărui număr.",
+    "cta_req": "Kupfra se descarcă gratuit pe iPhone și iPad. Calculatorul de beton e în versiunea gratuită, iar plăcile, vopseaua și zidăria vin cu acces complet.",
+    "teaser_h2": "Ghiduri de materiale",
+    "teaser_lede": "Cât beton, ciment, adeziv, chit de rosturi și vopsea să cumpărați, cu formula și un exemplu calculat pentru fiecare.",
+    "teaser_all": "Toate ghidurile"
+  },
+  "index": {
+    "title": "Ghiduri Kupfra: beton, ciment, adeziv și vopsea",
+    "description": "Cât beton și câți saci de ciment intră la un metru cub, cât adeziv de gresie și câtă vopsea lavabilă pe mp: formula și un exemplu calculat.",
+    "h1": "Ghiduri de materiale",
+    "lede": "Răspunsuri simple la întrebarea cât material cere o lucrare. Fiecare ghid dă formula, un exemplu calculat și adaosul pe care îl pun meseriașii, cu aceleași cifre pe care le folosește Kupfra."
+  },
+  "guides": {
+    "bags-of-cement-per-cubic-meter": {
+      "slug": "cati-saci-de-ciment-la-un-metru-cub",
+      "ct": "cement",
+      "title": "Câți saci de ciment intră la un metru cub de beton",
+      "description": "Câți saci de ciment de 40 și 25 kg intră la un metru cub de beton C16/20, C20/25, C25/30 și de șapă 1:4, cu nisip, pietriș și apă.",
+      "h1": "Câți saci de ciment intră la un metru cub de beton sau de șapă",
+      "card": "Ciment, nisip, pietriș și apă pe metru cub, în saci de 40 și 25 kg, pentru beton și șapă."
+    },
+    "how-much-concrete-do-i-need": {
+      "slug": "calcul-beton",
+      "ct": "concrete",
+      "title": "Calcul beton în m³: placă, fundație și stâlpi",
+      "description": "Calcul beton pentru placă, fundație continuă și stâlpi: volumul în metri cubi, adaosul pentru pierderi, comanda de la stație și cimentul în saci.",
+      "h1": "Calcul beton: câți metri cubi pentru placă și fundație",
+      "card": "Volumul pentru placă, fundație și stâlpi, adaosul pentru pierderi și ce comandați sau preparați."
+    },
+    "how-much-tile-adhesive-and-grout": {
+      "slug": "consum-adeziv-gresie-si-faianta",
+      "ct": "adhesive",
+      "title": "Consum adeziv gresie și faianță pe mp, plus chit",
+      "description": "Consumul de adeziv pentru gresie și faianță pe mp după dinții gletierei, ce gletieră alegeți după mărimea plăcii și cât chit de rosturi trebuie.",
+      "h1": "Consum adeziv gresie și faianță pe mp",
+      "card": "Adeziv pe mp după dinții gletierei, gletiera potrivită plăcii și chitul după placă și rost."
+    },
+    "how-much-paint-do-i-need": {
+      "slug": "cata-vopsea-lavabila-pe-mp",
+      "ct": "paint",
+      "title": "Câtă vopsea lavabilă intră pe mp și cât îmi trebuie",
+      "description": "Câtă vopsea lavabilă intră pe mp și câtă vă trebuie pentru o cameră: pereți și tavan, uși și ferestre, straturi și randamentul de pe găleată.",
+      "h1": "Câtă vopsea lavabilă intră pe mp",
+      "card": "Suprafața pereților și a tavanului, straturile și randamentul, transformate în litri și găleți."
+    }
+  },
+  "chrome": {
+    "locale": "ro_RO",
+    "home_aria": "Kupfra, pagina principală",
+    "nav_aria": "Meniul principal",
+    "modules": "Module",
+    "calculators": "Calculatoare",
+    "stairs": "Scări",
+    "price": "Gratuit și complet",
+    "questions": "Întrebări",
+    "guides": "Ghiduri",
+    "badge_alt": "Descărcați Kupfra din App Store",
+    "maker": "Kupfra este făcută de Visto Apps, marca lui Darius Cirjan. Întrebările ajung direct la mine:",
+    "footer_aria": "Subsolul paginii",
+    "support": "Asistență",
+    "privacy": "Confidențialitate",
+    "terms": "Termeni",
+    "more_apps": "Alte aplicații Visto Apps",
+    "trademarks": "iPhone, iPad și App Store sunt mărci comerciale sau mărci de servicii ale Apple Inc. IEC, BS, NEC, DIN și IRC sunt numite doar pentru a arăta ce norme publicate urmează Kupfra. Kupfra nu este afiliată și nu este aprobată de niciun organism de standardizare.",
+    "hosting": "Acest site este găzduit pe GitHub Pages de GitHub, Inc. Contact:",
+    "brand": "Visto Apps, marca lui Darius Cirjan.",
+    "made_by": "Creat de"
+  }
+}

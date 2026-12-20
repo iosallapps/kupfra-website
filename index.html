@@ -32,7 +32,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="preload" href="/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/styles.css?v=20261116s">
+    <link rel="stylesheet" href="/styles.css?v=20261220a">
     <script>document.documentElement.classList.add("js")</script>
     <!-- /build:head -->
     <link rel="preload" as="image" type="image/webp" href="/img/shot-home-600.webp" imagesrcset="/img/shot-home-360.webp 360w, /img/shot-home-600.webp 600w" imagesizes="(min-width: 960px) 250px, 46vw" fetchpriority="high">
@@ -185,11 +185,12 @@
             </a>
             <nav class="nav" aria-label="Main">
                 <ul class="nav-links">
-                    <li><a href="/#modules">Modules</a></li>
+                    <li class="nav-modules"><a href="/#modules">Modules</a></li>
                     <li><a href="/#calculators">Calculators</a></li>
-                    <li><a href="/#stairs">Stairs</a></li>
+                    <li class="nav-stairs"><a href="/#stairs">Stairs</a></li>
                     <li><a href="/#price">Free and unlock</a></li>
-                    <li><a href="/#questions">Questions</a></li>
+                    <li class="nav-questions"><a href="/#questions">Questions</a></li>
+                    <li><a href="/guides/">Guides</a></li>
                 </ul>
             </nav>
             <a class="badge badge-nav" href="https://apps.apple.com/app/apple-store/id6827716801?pt=127986706&ct=home-en&mt=8"><img src="/img/app-store-black-en-us.svg" width="120" height="40" alt="Download Kupfra on the App Store"></a>
@@ -446,6 +447,26 @@
             </div>
         </section>
 
+        <!-- build:guides-teaser -->
+    <section class="section guides-teaser" id="guides" aria-labelledby="guides-title">
+            <div class="wrap">
+                <div class="section-intro">
+                    <h2 id="guides-title">Material guides</h2>
+                    <p class="guides-lede">How much concrete, cement, brick, tile, adhesive and paint to buy, with the formula and a worked example for each.</p>
+                </div>
+                <div class="guide-cards">
+                    <a class="guide-card" href="/guides/how-much-concrete-do-i-need/"><h3>How much concrete do I need?</h3><p>Volume for slabs, footings, columns and post holes, the waste to add and what to order or mix.</p><span class="guide-more" aria-hidden="true">Read the guide<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                    <a class="guide-card" href="/guides/bags-of-cement-per-cubic-meter/"><h3>How many bags of cement per cubic meter?</h3><p>Cement, sand, gravel and water per cubic metre, and the bag count for each common bag size.</p><span class="guide-more" aria-hidden="true">Read the guide<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                    <a class="guide-card" href="/guides/how-many-bricks-per-square-meter/"><h3>How many bricks per square meter?</h3><p>Bricks and blocks per square metre or square foot, a whole wall counted, and the mortar to go with it.</p><span class="guide-more" aria-hidden="true">Read the guide<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                    <a class="guide-card" href="/guides/how-many-tiles-do-i-need/"><h3>How many tiles do I need?</h3><p>Tiles per square metre or square foot, the waste for each pattern and how many boxes to buy.</p><span class="guide-more" aria-hidden="true">Read the guide<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                    <a class="guide-card" href="/guides/how-much-tile-adhesive-and-grout/"><h3>How much tile adhesive and grout do I need?</h3><p>Adhesive per square metre by trowel notch, the notch for your tile and grout from tile and joint size.</p><span class="guide-more" aria-hidden="true">Read the guide<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                    <a class="guide-card" href="/guides/how-much-paint-do-i-need/"><h3>How much paint do I need for a room?</h3><p>Wall and ceiling area, coats and spreading rate, turned into litres or gallons and cans.</p><span class="guide-more" aria-hidden="true">Read the guide<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                </div>
+                <p class="guides-all"><a href="/guides/">All guides</a></p>
+            </div>
+        </section>
+        <!-- /build:guides-teaser -->
+
         <section class="closing" aria-labelledby="closing-title">
             <div class="wrap">
                 <img class="closing-art reveal" src="/img/art-stairs-900.webp" width="900" height="598" alt="" loading="lazy" decoding="async">
@@ -473,6 +494,7 @@
                         <li><a href="/#calculators">Calculators</a></li>
                         <li><a href="/#price">Free and unlock</a></li>
                         <li><a href="/#questions">Questions</a></li>
+                        <li><a href="/guides/">Guides</a></li>
                         <li><a href="/support.html">Support</a></li>
                         <li><a href="/privacy.html">Privacy</a></li>
                         <li><a href="/terms.html">Terms</a></li>

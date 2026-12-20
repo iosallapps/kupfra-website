@@ -1,0 +1,82 @@
+{
+  "ui": {
+    "lang_self": "Français",
+    "skip": "Aller au contenu",
+    "crumb_guides": "Guides",
+    "crumb_aria": "Fil d’Ariane",
+    "updated": "Mis à jour le",
+    "date": "20 décembre 2026",
+    "more": "Autres guides",
+    "read": "Lire le guide",
+    "langs_label": "Aussi en",
+    "langs_aria": "Autres langues",
+    "cta_h2": "Laissez Kupfra faire les calculs sur le chantier.",
+    "cta_lede": "Saisissez les dimensions une fois et Kupfra affiche le volume, les sacs, les carreaux ou les pots à acheter, avec le détail de chaque calcul.",
+    "cta_req": "Kupfra se télécharge gratuitement sur iPhone et iPad. Le calcul du béton fait partie de la version gratuite ; carrelage, peinture et maçonnerie viennent avec l’accès complet.",
+    "teaser_h2": "Guides des matériaux",
+    "teaser_lede": "Combien de béton, de ciment, de colle carrelage et de peinture acheter, avec la formule et un exemple chiffré.",
+    "teaser_all": "Tous les guides"
+  },
+  "index": {
+    "title": "Guides Kupfra : béton, ciment, colle carrelage, peinture",
+    "description": "Combien de béton, de sacs de ciment, de colle carrelage et de peinture acheter : la formule, un exemple chiffré et la marge à prévoir.",
+    "h1": "Guides des matériaux",
+    "lede": "Des réponses claires sur la quantité de matériau qu’un chantier demande. Chaque guide donne la formule, un exemple en mètres et en kilos et la marge d’usage, avec les mêmes chiffres que Kupfra."
+  },
+  "guides": {
+    "how-much-concrete-do-i-need": {
+      "slug": "calcul-beton",
+      "ct": "concrete",
+      "title": "Calcul béton : volume en m³ pour dalle et fondation",
+      "description": "Calcul du béton en m³ pour une dalle, une semelle filante, des poteaux ou un trou de 30x30x30 cm, avec la marge et les sacs de ciment.",
+      "h1": "Calcul béton : combien de m³ ?",
+      "card": "Volume d’une dalle, d’une fondation ou d’un poteau, la marge à prévoir et le ciment en sacs."
+    },
+    "bags-of-cement-per-cubic-meter": {
+      "slug": "combien-de-sac-de-ciment-pour-1m3",
+      "ct": "cement",
+      "title": "Combien de sacs de ciment pour 1 m³ de béton ou de chape ?",
+      "description": "Ciment, sable, gravier et eau pour 1 m³ de béton ou de chape, et le nombre de sacs de 35 kg ou de 25 kg, avec une dalle et une chape en exemple.",
+      "h1": "Combien de sacs de ciment pour 1 m³ ?",
+      "card": "Ciment, sable, gravier et eau par m³, et le nombre de sacs de 35 ou 25 kg."
+    },
+    "how-much-tile-adhesive-and-grout": {
+      "slug": "consommation-colle-carrelage",
+      "ct": "adhesive",
+      "title": "Consommation colle carrelage au m² : denture et 60x60",
+      "description": "Consommation de colle carrelage au m² selon la denture, au sol comme au mur, le double encollage pour du 60x60 et la quantité de joint.",
+      "h1": "Consommation de colle carrelage au m²",
+      "card": "Colle au m² selon la denture, la denture pour votre carreau et le joint à prévoir."
+    },
+    "how-much-paint-do-i-need": {
+      "slug": "combien-de-peinture-par-m2",
+      "ct": "paint",
+      "title": "Combien de peinture par m² ? Pour 10, 20 ou 30 m²",
+      "description": "Combien de litres de peinture par m² et pour 10, 20 ou 30 m² : surface des murs, nombre de couches et rendement, avec une pièce en exemple.",
+      "h1": "Combien de peinture par m² ?",
+      "card": "Surface, couches et rendement, convertis en litres et en pots."
+    }
+  },
+  "chrome": {
+    "locale": "fr_FR",
+    "home_aria": "Kupfra, accueil",
+    "nav_aria": "Menu principal",
+    "modules": "Modules",
+    "calculators": "Calculs",
+    "stairs": "Escaliers",
+    "price": "Gratuit et complet",
+    "questions": "Questions",
+    "guides": "Guides",
+    "badge_alt": "Télécharger Kupfra dans l’App Store",
+    "maker": "Kupfra est conçu par Visto Apps, la marque de Darius Cirjan. Vos questions m’arrivent directement :",
+    "footer_aria": "Pied de page",
+    "support": "Assistance",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "more_apps": "Autres apps de Visto Apps",
+    "trademarks": "iPhone, iPad et App Store sont des marques ou des marques de service d’Apple Inc. IEC, BS, NEC, DIN et IRC sont cités uniquement pour indiquer les règles publiées que suit Kupfra. Kupfra n’est affilié à aucun organisme de normalisation et n’est approuvé par aucun.",
+    "hosting": "Ce site est hébergé sur GitHub Pages par GitHub, Inc. Contact :",
+    "brand": "Visto Apps, la marque de Darius Cirjan.",
+    "made_by": "Conçu par"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "ui": {
+    "lang_self": "English",
+    "skip": "Skip to content",
+    "crumb_guides": "Guides",
+    "crumb_aria": "Breadcrumb",
+    "updated": "Updated",
+    "date": "20 December 2026",
+    "more": "More guides",
+    "read": "Read the guide",
+    "langs_label": "Also in",
+    "langs_aria": "Other languages",
+    "cta_h2": "Let Kupfra do the sums on site.",
+    "cta_lede": "Enter the sizes once and Kupfra shows the volume, the bags, tiles or cans to buy and the working behind every number, in metric or imperial.",
+    "cta_req": "Kupfra is free to download for iPhone and iPad. The concrete calculator is in the free version; tiles, paint and masonry come with full access.",
+    "teaser_h2": "Material guides",
+    "teaser_lede": "How much concrete, cement, brick, tile, adhesive and paint to buy, with the formula and a worked example for each.",
+    "teaser_all": "All guides"
+  },
+  "index": {
+    "title": "Kupfra Guides: Concrete, Bricks, Tiles and Paint",
+    "description": "How much concrete, cement, bricks, tiles, tile adhesive, grout and paint to buy: the formula, a worked example and the waste to add for each.",
+    "h1": "Material guides",
+    "lede": "Plain answers to how much material a job takes. Each guide gives the formula, a worked example in metric and imperial and the waste allowance trades add, with the same numbers Kupfra uses."
+  },
+  "guides": {
+    "how-much-concrete-do-i-need": {
+      "slug": "how-much-concrete-do-i-need",
+      "ct": "concrete",
+      "title": "How Much Concrete Do I Need? Slabs, Footings, Posts",
+      "description": "Work out how much concrete you need for a slab, footing, column or post hole, in cubic metres or cubic yards, with waste and the ready-mix order.",
+      "h1": "How much concrete do I need?",
+      "card": "Volume for slabs, footings, columns and post holes, the waste to add and what to order or mix."
+    },
+    "bags-of-cement-per-cubic-meter": {
+      "slug": "bags-of-cement-per-cubic-meter",
+      "ct": "cement",
+      "title": "How Many Bags of Cement per Cubic Meter of Concrete?",
+      "description": "Cement, sand, gravel and water for one cubic metre of concrete or screed, and how many bags of 25, 40 or 50 kg or 94 lb that makes.",
+      "h1": "How many bags of cement per cubic meter?",
+      "card": "Cement, sand, gravel and water per cubic metre, and the bag count for each common bag size."
+    },
+    "how-many-bricks-per-square-meter": {
+      "slug": "how-many-bricks-per-square-meter",
+      "ct": "bricks",
+      "title": "How Many Bricks per Square Meter? With Mortar",
+      "description": "How many bricks or blocks per square metre or square foot of wall for common sizes, how to count a whole wall and how much mortar to buy.",
+      "h1": "How many bricks per square meter?",
+      "card": "Bricks and blocks per square metre or square foot, a whole wall counted, and the mortar to go with it."
+    },
+    "how-many-tiles-do-i-need": {
+      "slug": "how-many-tiles-do-i-need",
+      "ct": "tiles",
+      "title": "How Many Tiles Do I Need? Formula, Waste and Boxes",
+      "description": "Count the tiles for a floor or wall from the room and tile size, add the right waste for straight, diagonal or herringbone, and turn it into boxes.",
+      "h1": "How many tiles do I need?",
+      "card": "Tiles per square metre or square foot, the waste for each pattern and how many boxes to buy."
+    },
+    "how-much-tile-adhesive-and-grout": {
+      "slug": "how-much-tile-adhesive-and-grout",
+      "ct": "adhesive",
+      "title": "How Much Tile Adhesive and Grout Do I Need per m²?",
+      "description": "Tile adhesive per square metre for each trowel notch, which notch suits your tile size, and the grout formula for your tile and joint width.",
+      "h1": "How much tile adhesive and grout do I need?",
+      "card": "Adhesive per square metre by trowel notch, the notch for your tile and grout from tile and joint size."
+    },
+    "how-much-paint-do-i-need": {
+      "slug": "how-much-paint-do-i-need",
+      "ct": "paint",
+      "title": "How Much Paint Do I Need for a Room? Litres and Gallons",
+      "description": "Work out how much paint a room needs: wall and ceiling area, doors and windows, coats and the spreading rate, in litres or gallons, with a worked example.",
+      "h1": "How much paint do I need for a room?",
+      "card": "Wall and ceiling area, coats and spreading rate, turned into litres or gallons and cans."
+    }
+  }
+}
