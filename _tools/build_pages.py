@@ -36,7 +36,7 @@ def tracked_link(page):
     return store_link(campaign)
 
 EMAIL = "iosallapps@gmail.com"
-STYLE_VERSION = "20261222a"
+STYLE_VERSION = "20261222b"
 FORBIDDEN = ["—", "–", "&mdash;", "&ndash;", "&#8212;", "&#8211;"]
 
 DESC = ("Construction and electrical calculator with a 3D stair designer: cable size, concrete, tiles, roof and more, "
